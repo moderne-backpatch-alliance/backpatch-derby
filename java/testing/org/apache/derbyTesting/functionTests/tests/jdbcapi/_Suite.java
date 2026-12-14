@@ -165,6 +165,7 @@ public class _Suite extends BaseTestCase  {
                 suite.addTest(XAJNDITest.suite());
             }
             suite.addTest(InvalidLDAPServerAuthenticationTest.suite());
+            suite.addTest(LDAPSearchFilterEscapingTest.suite());
             
             // XA and ConnectionPool Datasource are not available with
             // JSR169 so can't run InternationalConnectTest. 

@@ -220,6 +220,7 @@ org.apache.derbyTesting.functionTests.tests.jdbcapi.JDBCDriversEmbeddedTest.clas
 org.apache.derbyTesting.functionTests.tests.jdbcapi.JDBCDriversPropertyTest.class
 org.apache.derbyTesting.functionTests.tests.jdbcapi.JDBCHarnessJavaTest.class
 org.apache.derbyTesting.functionTests.tests.jdbcapi.LDAPAuthenticationTest.class
+org.apache.derbyTesting.functionTests.tests.jdbcapi.LDAPSearchFilterEscapingTest.class
 org.apache.derbyTesting.functionTests.tests.jdbcapi.LargeDataLocksTest.class
 org.apache.derbyTesting.functionTests.tests.jdbcapi.LobLengthTest.class
 org.apache.derbyTesting.functionTests.tests.jdbcapi.LobRsGetterTest.class
